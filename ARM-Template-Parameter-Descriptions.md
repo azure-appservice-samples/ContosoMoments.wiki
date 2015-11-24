@@ -1,7 +1,7 @@
 # ARM Template Parameter Descriptions
 
 | Parameters            | Description |
-|---------------------------
+|-----------------------|-------------|
 | ServerLocation        | test |
 | sqlAdministratorLogin | test |
 | dbAdminPassword       | test |
